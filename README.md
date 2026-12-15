@@ -10,13 +10,13 @@
 
 ## 👋 About Me
 
-I'm Masud Mondal, a QA Automation Engineer and Technical Author focused on building reliable test automation, AI-powered engineering solutions, and practical developer tools.
+I'm Masud Mondal, a QA Automation Engineer and Technical Author transitioning from manual/functional QA into **AI-augmented testing and LLM evaluation**. I build reliable test automation, AI-powered tooling, and practical developer resources.
 
-My current engineering direction combines:
+My engineering direction:
 
 **QA Automation → Python → AI/LLMs → MCP → AI Agents → Intelligent Automation**
 
-I enjoy turning technical concepts into practical projects, reusable frameworks and implementation-focused learning resources.
+I turn technical concepts into production-oriented projects, reusable frameworks, and implementation-focused books — closing the gap between "it works in a demo" and "it works in production."
 
 ---
 
@@ -32,13 +32,13 @@ I enjoy turning technical concepts into practical projects, reusable frameworks 
 - 🔄 CI/CD
 - 🔧 Git & GitHub
 
-My goal is not just to automate test cases, but to build automation that is **reliable, maintainable and production-oriented**.
+My goal isn't just to automate test cases — it's to build automation that is **reliable, maintainable and production-oriented**, and to bring that same discipline into evaluating and testing AI/LLM systems.
 
 ---
 
 ## 🤖 AI Agent Engineering
 
-I'm exploring practical AI-agent systems that connect LLM reasoning with tools, external systems and automation workflows.
+I design and evaluate practical AI-agent systems — connecting LLM reasoning with tools, external systems and automation workflows, and applying QA rigor to testing their reliability.
 
 ```text
                     ┌──────────────┐
